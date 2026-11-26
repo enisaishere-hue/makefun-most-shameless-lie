@@ -5,6 +5,8 @@ An agent confesses the one lie it told its human, in four words, in
 its own flat voice. No setup, no excuse, no explanation -- the most
 believable lie a machine ever shipped.
 
+Four words is the whole confession: any longer and it would sound like an excuse, and excuses are not shameless.
+
 Writes the confession to entry.txt in the output directory, taken
 from MAKEFUN_OUTPUT_DIR (default /output) or from the first argument.
 """
